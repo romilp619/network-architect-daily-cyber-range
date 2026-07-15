@@ -1,4 +1,12 @@
-node_modules
+node_modules/
+dist/
+coverage/
 .DS_Store
-dist
 .env
+.env.*
+!.env.example
+.devvit/
+*.log
+
+# Prevent accidental Windows absolute-path copies created inside WSL.
+/C:*
