@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" type="text/css" href="splash.css" />
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, width=device-width, height=device-height, user-scalable=0"
+    />
+    <title>Network Architect</title>
+  </head>
+  <body class="app">
+    <main class="shell">
+      <section class="diagram" aria-hidden="true">
+        <div class="node node-a">OSI</div>
+        <div class="node node-b">TLS</div>
+        <div class="node node-c">VPC</div>
+        <div class="node node-d">DNS</div>
+        <div class="line line-a"></div>
+        <div class="line line-b"></div>
+        <div class="packet packet-a"></div>
+        <div class="packet packet-b"></div>
+      </section>
+
+      <p class="eyebrow">Daily interactive cyber range</p>
+      <h1>Network Architect</h1>
+      <p class="description">
+        Drag real network controls into place, configure their security boundaries,
+        and defend live traffic across three difficulty levels.
+      </p>
+
+      <div class="stats">
+        <span>Easy Firewall</span>
+        <span>Medium DNS</span>
+        <span>Hard Zero Trust</span>
+      </div>
+
+      <button class="start-button" id="start-button">Open today's lab</button>
+      <p class="controls">Drag devices. Configure policies. Stop hostile traffic.</p>
+      <p class="operator" id="operator"></p>
+    </main>
+
+    <script type="module" src="splash.ts" defer></script>
+  </body>
+</html>
